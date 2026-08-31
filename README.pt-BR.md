@@ -8,7 +8,7 @@
   ### **Desenvolvedor de Software e Estudante de ADS na Fatec Taubaté**
 
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lucasresendev)
-  [![Portfólio Web](https://img.shields.io/badge/Portfólio_Web-0f4c80?style=for-the-badge&logo=astro&logoColor=white)](https://lucasresende.pages.dev)
+  [![Portfólio Web](https://img.shields.io/badge/Portfólio_Web-0f4c80?style=for-the-badge&logo=astro&logoColor=white)](https://lucasresendev.com)
   [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/lucasresendev)
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=0F4C80&center=true&vcenter=true&width=600&lines=Fatec+Taubat%C3%A9+-+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Full+Stack+Development+%26+Software+Engineering;Da+Estrat%C3%A9gia+de+Neg%C3%B3cios+ao+C%C3%B3digo" alt="Fatec Taubaté - Análise e Desenvolvimento de Sistemas" />
@@ -33,8 +33,8 @@
 
 > 💡 Projetos focados em resolver problemas reais de negócio e processos, utilizando IA como ferramenta de produtividade e aceleração de desenvolvimento, enquanto consolido fundamentos teóricos.
 
-- 🇨🇳 **[Plataforma Mandarim (Centro Tao Ch'an)](https://lucasresende.pages.dev/projeto-mandarin-app/):** Web App em **Next.js & Supabase** orquestrado por IA para auxílio no ensino da língua chinesa.
-- 🖼️ **[Ferramenta Canvas JS (Vercel)](https://lucasresende.pages.dev/projeto-canvas-app):** Aplicação interativa de automação gráfica para recortes nos formatos A3/A4.
+- 🇨🇳 **[Plataforma Mandarim (Centro Tao Ch'an)](https://lucasresendev.com/projeto-mandarin-app/):** Web App em **Next.js & Supabase** orquestrado por IA para auxílio no ensino da língua chinesa.
+- 🖼️ **[Ferramenta Canvas JS (Vercel)](https://lucasresendev.com/projeto-canvas-app):** Aplicação interativa de automação gráfica para recortes nos formatos A3/A4.
 
 ---
 
@@ -59,5 +59,5 @@
 ---
 
 <div align="center">
-  🌐 <b>Blog & Portfólio Pessoal:</b> <a href="https://lucasresende.pages.dev">lucasresende.pages.dev</a> · Pindamonhangaba - SP (Vale do Paraíba)
+  🌐 <b>Blog & Portfólio Pessoal:</b> <a href="https://lucasresendev.com">lucasresende.pages.dev</a> · Pindamonhangaba - SP (Vale do Paraíba)
 </div>
