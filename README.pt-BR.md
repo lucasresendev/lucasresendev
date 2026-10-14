@@ -10,7 +10,7 @@
 **Em busca de oportunidade como Estagiário em Desenvolvimento de Software**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lucasresendev)
-[![Portfólio Web](https://img.shields.io/badge/Portf%C3%B3lio_Web-0f4c80?style=for-the-badge&logo=astro&logoColor=white)](https://lucasresendev.com)
+[![Portfólio Web](https://img.shields.io/badge/Portf%C3%B3lio_Web-0f4c80?style=for-the-badge&logo=astro&logoColor=white)](https://lucasresende.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucasresendev)
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=0F4C80&center=true&vcenter=true&width=600&lines=Fatec+Taubat%C3%A9+-+An%C3%A1lise+e+Desenvolvimento+de+Sistemas;Em+busca+de+Est%C3%A1gio+em+Desenvolvimento+de+Software;Da+L%C3%B3gica+e+Baixo+N%C3%ADvel+a+Solu%C3%A7%C3%B5es+Web+Reais" alt="Fatec Taubaté - Análise e Desenvolvimento de Sistemas" />
@@ -54,7 +54,7 @@ _Single Page Application (SPA) para fatiamento inteligente de imagens e PDFs par
 - **Problema real:** Equipes de escolas e secretarias precisavam criar murais de mais de 1 metro, mas só tinham impressoras locais A4/A3.
 - **Impacto:** Utilizado ativamente por **mais de 50 colaboradores** em ambientes educacionais, economizando horas de montagem manual e evitando desperdício de papel e tinta.
 - **Engenharia:** Desenvolvido em **JavaScript Vanilla (ES6+)** sem frameworks pesados de build. Manipulação de Canvas 2D via **Fabric.js**, renderização e compilação de PDFs diretamente no navegador com **PDF.js** e **jsPDF**, suporte a gestos touch móveis (**Hammer.js**) e empacotamento com **JSZip**.
-- 🔗 **[Ver Código no GitHub](https://github.com/lucasresendev/app-recorte-cartazes)** · **[Testar Aplicação Online (Vercel)](https://recorte-cartazes.vercel.app)** · **[Ler Estudo de Caso no Portfólio](https://lucasresendev.com/projeto-canvas-app)**
+- 🔗 **[Ver Código no GitHub](https://github.com/lucasresendev/app-recorte-cartazes)** · **[Testar Aplicação Online (Vercel)](https://recorte-cartazes.vercel.app)** · **[Ler Estudo de Caso no Portfólio](https://lucasresende.com/projeto-canvas-app)**
 
 #### 2. ⚙️ [Introdução à Linguagem C & Gestão de Memória](https://github.com/lucasresendev/fatec-c-programming-language)
 
@@ -72,13 +72,13 @@ _Exercícios de lógica de programação da Fatec Taubaté com tipagem estática
 - **Boas práticas:** Tipagem estática rigorosa para evitar falhas em tempo de execução, modelagem de dados com `interfaces`, testes de mesa (desk checking com tabela de rastreio de memória) e escrita de código limpo e modular.
 - 🔗 **[Ver Repositório no GitHub](https://github.com/lucasresendev/fatec-algorithms-logic)**
 
-#### 4. 🇨🇳 [Plataforma Tao Ch'an Mandarim (EdTech em Produção)](https://lucasresendev.com/projeto-mandarin-app/)
+#### 4. 🇨🇳 [Plataforma Tao Ch'an Mandarim (EdTech em Produção)](https://lucasresende.com/projeto-mandarin-app/)
 
 _Ecossistema web completo de apoio ao aprendizado de mandarim para alunos voluntários._
 
 - **Arquitetura Full Stack:** Construído com **Next.js 19 (App Router)**, **TypeScript**, **Supabase** (PostgreSQL com Row Level Security e Storage privado).
 - **Engenharia e IA:** Integração do algoritmo de repetição espaçada **FSRS** (`ts-fsrs`), gravação de áudio nativa via `MediaRecorder` com limpeza de recursos de hardware para evitar memory leaks em navegadores mobile.
-- 🔗 **[Ler Estudo de Caso Completo](https://lucasresendev.com/projeto-mandarin-app/)**
+- 🔗 **[Ler Estudo de Caso Completo](https://lucasresende.com/projeto-mandarin-app/)**
 
 ---
 
@@ -110,5 +110,5 @@ Organizadas com transparência entre o que coloco em prática e o que estou apro
 Estou sempre aberto a feedbacks, mentorias, trocas técnicas e oportunidades de estágio. Se você procura alguém dedicado, com sede de aprender e que gosta de colocar a mão na massa para resolver problemas:
 
 - 💼 **LinkedIn:** [linkedin.com/in/lucasresendev](https://linkedin.com/in/lucasresendev)
-- 🌐 **Portfólio & Blog:** [lucasresendev.com](https://lucasresendev.com)
+- 🌐 **Portfólio & Blog:** [lucasresende.com](https://lucasresende.com)
 - 📍 **Localização:** Pindamonhangaba - SP (Vale do Paraíba) · Disponível para **Estágio Remoto ou Híbrido**
