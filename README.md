@@ -10,7 +10,7 @@
 **Actively seeking an Internship in Software Development**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lucasresendev)
-[![Web Portfolio](https://img.shields.io/badge/Web_Portfolio-0f4c80?style=for-the-badge&logo=astro&logoColor=white)](https://lucasresendev.com)
+[![Web Portfolio](https://img.shields.io/badge/Web_Portfolio-0f4c80?style=for-the-badge&logo=astro&logoColor=white)](https://lucasresende.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/lucasresendev)
 
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=0F4C80&center=true&vcenter=true&width=600&lines=Fatec+Taubat%C3%A9+-+Systems+Analysis+%26+Development;Seeking+Software+Engineering+Internships;From+Low-Level+C+to+Real-World+Web+Apps" alt="Fatec Taubaté - Systems Analysis and Development" />
@@ -54,7 +54,7 @@ _Single Page Application (SPA) for smart image and multi-page PDF slicing across
 - **Real-world problem:** School staff and administration teams needed to produce large posters and murals (> 1 meter wide), but were restricted to standard office A4/A3 printers.
 - **Measurable impact:** Adopted as a daily workflow tool by **50+ staff members** across educational environments, saving hours of manual trial-and-error and preventing paper and ink waste.
 - **Engineering craft:** Built in **Vanilla JavaScript (ES6+)** with zero build/bundling overhead. 2D Canvas manipulation via **Fabric.js**, client-side PDF ingestion and rendering via **PDF.js** and **jsPDF**, mobile touch gesture handling (**Hammer.js**), and ZIP packaging via **JSZip**.
-- 🔗 **[GitHub Repository](https://github.com/lucasresendev/app-recorte-cartazes)** · **[Live Application (Vercel)](https://recorte-cartazes.vercel.app)** · **[Read Portfolio Case Study](https://lucasresendev.com/projeto-canvas-app)**
+- 🔗 **[GitHub Repository](https://github.com/lucasresendev/app-recorte-cartazes)** · **[Live Application (Vercel)](https://recorte-cartazes.vercel.app)** · **[Read Portfolio Case Study](https://lucasresende.com/projeto-canvas-app)**
 
 #### 2. ⚙️ [Introduction to C & Memory Management](https://github.com/lucasresendev/fatec-c-programming-language)
 
@@ -72,13 +72,13 @@ _Fatec Taubaté logic laboratory exercises developed with static typing and clea
 - **Disciplined engineering:** Strict static typing to catch runtime bugs at compile time, domain modeling using `interfaces`, desk checking (RAM trace tables), and modular, readable code.
 - 🔗 **[GitHub Repository](https://github.com/lucasresendev/fatec-algorithms-logic)**
 
-#### 4. 🇨🇳 [Tao Ch'an Mandarin Learning Platform (EdTech in Production)](https://lucasresendev.com/projeto-mandarin-app/)
+#### 4. 🇨🇳 [Tao Ch'an Mandarin Learning Platform (EdTech in Production)](https://lucasresende.com/projeto-mandarin-app/)
 
 _Full-stack web learning ecosystem built to support my volunteer Mandarin Chinese students._
 
 - **Full Stack Architecture:** Built with **Next.js 19 (App Router)**, **TypeScript**, and **Supabase** (PostgreSQL with Row Level Security and private storage).
 - **Engineering & AI:** Integrated the 4th-generation **FSRS** spaced repetition algorithm (`ts-fsrs`), native `MediaRecorder` audio capture with strict peripheral cleanup to prevent mobile browser memory leaks.
-- 🔗 **[Read Full Case Study](https://lucasresendev.com/projeto-mandarin-app/)**
+- 🔗 **[Read Full Case Study](https://lucasresende.com/projeto-mandarin-app/)**
 
 ---
 
@@ -110,5 +110,5 @@ Transparently organized between daily practice and ongoing study:
 I am always open to feedback, mentorship, tech discussions, and internship opportunities. If you are looking for an intern with genuine curiosity, high ownership, and a strong work ethic:
 
 - 💼 **LinkedIn:** [linkedin.com/in/lucasresendev](https://linkedin.com/in/lucasresendev)
-- 🌐 **Portfolio & Blog:** [lucasresendev.com](https://lucasresendev.com)
+- 🌐 **Portfolio & Blog:** [lucasresende.com](https://lucasresende.com)
 - 📍 **Location:** Pindamonhangaba, SP - Brazil (Vale do Paraíba) · Available for **Remote or Hybrid Internships**
