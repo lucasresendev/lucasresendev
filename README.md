@@ -5,7 +5,7 @@
 
 # 👋 Hello! I'm Lucas Resende (`@lucasresendev`)
 
-### **Systems Analysis and Development Student at Fatec Taubaté
+### Systems Analysis and Development Student at Fatec Taubaté
 
 **Actively seeking an Internship in Software Development**
 
